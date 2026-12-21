@@ -1,8 +1,44 @@
+# Interpretable Predictive Models for Healthcare via Rational Multi-Layer Perceptrons
+
+**ACM Transactions on Management Information Systems (TMIS)**  
+Volume 15, Issue 3, Article 12 · September 2024
+
+**Authors:** [Thiti Suttaket](https://github.com/tsuttaket) and
+[Stanley Kok](https://github.com/stakok)
+
+Department of Information Systems and Analytics, National University of Singapore
+
+[Paper (PDF)](https://dl.acm.org/doi/pdf/10.1145/3671150) |
+[ACM Digital Library](https://doi.org/10.1145/3671150) |
+[MIMIC-III benchmarks](https://github.com/YerevaNN/mimic3-benchmarks)
+
 ## Overview
 
-This repository contains Python code implementing the Rational Multi-Layer Perceptrons (RMLP) model, along with experimentation on the MIMIC-III dataset. This implementation accompanies the paper:
+Two patients can have the same average heart rate over three hours even
+when one patient’s readings rise and the other’s fall. The order of the
+measurements carries information that the average loses.
 
-Suttaket, T., & Kok, S. (2024). Interpretable Predictive Models for Healthcare via Rational Multi-Layer Perceptrons. ACM Transactions on Management Information Systems.
+**Rational Multi-Layer Perceptrons (RMLP)** learn patterns in sequences
+of clinical observations. Each pattern receives a score indicating how
+closely it matches a patient’s record. A multilayer perceptron combines
+these scores to make a prediction.
+
+## Key Contributions
+
+- **Learning from sequences.** We use weighted finite-state automata to
+  extend multilayer perceptrons from fixed sets of features to time series.
+- **Interpretable patterns.** Each automaton links observations across
+  time, making it possible to inspect which measurements matched a learned
+  pattern and in what order.
+- **Clinical evaluation.** We evaluated RMLP on six clinical prediction
+  tasks. This repository includes two experiments on MIMIC-III.
+  - [In-hospital mortality](https://github.com/stakok/RMLP/blob/main/main_ihm.py)
+    uses the first 48 hours of intensive care data to predict whether a
+    patient will die during the hospital stay.
+  - [Decompensation](https://github.com/stakok/RMLP/blob/main/main_decomp.py)
+    estimates the risk of death within the next 24 hours as new
+    observations arrive.
+
 
 ## Usage
 

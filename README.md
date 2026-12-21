@@ -15,7 +15,6 @@ Department of Information Systems and Analytics, National University of Singapor
 Two patients can have the same average heart rate over three hours even
 when one patient’s readings rise and the other’s fall. The order of the
 measurements carries information that the average loses.
-
 **Rational Multi-Layer Perceptrons (RMLP)** learn patterns in sequences
 of clinical observations. Each pattern receives a score indicating how
 closely it matches a patient’s record. A multilayer perceptron combines

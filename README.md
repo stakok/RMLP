@@ -8,8 +8,7 @@ Volume 15, Issue 3, Article 12 · September 2024
 
 Department of Information Systems and Analytics, National University of Singapore
 
-[Paper (PDF)](https://dl.acm.org/doi/pdf/10.1145/3671150) |
-[ACM Digital Library](https://doi.org/10.1145/3671150) 
+[Paper (PDF)](https://dl.acm.org/doi/pdf/10.1145/3671150) 
 
 ## Overview
 
